@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ═══ SEO META TAGS ═══ -->
+<title>Aliza — Future IAS Officer | Student Portfolio | Madhubani, Bihar</title>
+<meta name="description" content="Hi, I'm Aliza — a 4th class student from Madhubani, Bihar with a big dream of becoming an IAS Officer. I love AI, Robotics, Space Science, and serving India. Explore my portfolio, interests, family story, and fun games I made!" />
+<meta name="keywords" content="Aliza, student portfolio, future IAS officer, Bihar student, Madhubani, Darbhanga, young dreamer, AI enthusiast, robotics, space science, 4th class student, India, student website" />
+<meta name="author" content="Aliza" />
+<meta name="robots" content="index, follow" />
+<meta name="language" content="English" />
+<meta name="theme-color" content="#d4a843" />
+<meta name="geo.region" content="IN-BR" />
+<meta name="geo.placename" content="Madhubani, Bihar, India" />
+
+<!-- Open Graph (WhatsApp / Facebook preview) -->
+<meta property="og:title" content="Aliza — Future IAS Officer | Student Portfolio" />
+<meta property="og:description" content="A 4th class student from Bihar with big dreams! Love AI, Robotics, Space Science. Play games I made &amp; explore my story!" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Aliza — Future IAS Officer | Student Portfolio" />
+<meta name="twitter:description" content="A 4th class student from Bihar — big dreams, AI passion, games &amp; a mission to serve India as an IAS Officer!" />
+
+<!-- Schema.org Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aliza",
+  "description": "Future IAS Officer, 4th class student from Madhubani, Bihar. Passionate about AI, Robotics, Space Science and public service.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Madhubani",
+    "addressRegion": "Bihar",
+    "addressCountry": "IN"
+  },
+  "knowsAbout": ["Artificial Intelligence","Robotics","Space Science","IAS Preparation","Public Service","Game Development"],
+  "nationality": "Indian",
+  "familyName": "Ansari",
+  "givenName": "Aliza"
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --black: #0a0a0a;
+    --deep: #111318;
+    --card: #16191f;
+    --border: #2a2d35;
+    --gold: #d4a843;
+    --gold-light: #f0c96a;
+    --cream: #f5f0e8;
+    --muted: #8a8fa0;
+    --text: #e8e4dc;
+    --accent: #c8b89a;
+    --rose: #e8846a;
+    --teal: #5bc8b8;
+    --lavender: #a89fd4;
+    --pink: #ff4da6;
+    --cyan: #00e5ff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--black);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* STARS */
+  .stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+  .stars span {
+    position: absolute; border-radius: 50%; background: white;
+    animation: twinkle var(--d, 3s) ease-in-out infinite alternate; opacity: 0;
+  }
+  @keyframes twinkle {
+    0% { opacity: 0; transform: scale(0.8); }
+    100% { opacity: var(--op, 0.6); transform: scale(1.2); }
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    padding: 0.8rem 1.25rem;
+    display: flex; justify-content: space-between; align-items: center;
+    background: rgba(10,10,10,0.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 900; color: var(--gold); }
+  .nav-links { display: flex; gap: 0.9rem; list-style: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links .game-link a { color: var(--pink); }
+  .nav-links .game-link a:hover { color: #ff80c0; }
+  @media (max-width: 430px) {
+    .nav-links { gap: 0.5rem; }
+    .nav-links a { font-size: 0.6rem; }
+    .nav-logo { font-size: 1rem; }
+  }
+
+  section { position: relative; z-index: 1; }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 6rem 1.5rem 5rem; position: relative; overflow: hidden;
+  }
+  .hero-glow {
+    position: absolute; width: 500px; height: 500px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(212,168,67,0.15) 0%, transparent 70%);
+    top: 50%; left: 50%; transform: translate(-50%,-50%); pointer-events: none;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.4rem 1rem; border: 1px solid var(--gold); border-radius: 50px;
+    font-size: 0.68rem; font-family: 'Space Mono', monospace; color: var(--gold);
+    letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.5rem;
+    animation: fadeUp 0.8s ease both;
+  }
+  .badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: pulse 2s ease infinite; }
+  @keyframes pulse { 0%, 100% { opacity:1; transform:scale(1); } 50% { opacity:0.4; transform:scale(0.6); } }
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.5rem, 14vw, 8rem);
+    font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: var(--cream);
+    animation: fadeUp 0.8s ease 0.1s both;
+  }
+  .hero-name span {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .hero-tagline {
+    font-size: clamp(0.83rem, 3vw, 1.05rem); color: var(--muted);
+    letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500;
+    margin: 1rem 0 2rem; animation: fadeUp 0.8s ease 0.2s both;
+  }
+  .hero-tagline em { font-style: normal; color: var(--accent); }
+  .hero-intro {
+    max-width: 540px; font-size: clamp(0.93rem, 3vw, 1.02rem);
+    color: var(--accent); line-height: 1.8; margin-bottom: 2.5rem;
+    animation: fadeUp 0.8s ease 0.3s both;
+  }
+  .hero-btns {
+    display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center;
+    animation: fadeUp 0.8s ease 0.4s both;
+  }
+  .btn {
+    padding: 0.7rem 1.4rem; border-radius: 50px;
+    font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em;
+    cursor: pointer; text-decoration: none; transition: all 0.25s;
+    border: none; display: inline-block;
+  }
+  .btn-primary { background: var(--gold); color: var(--black); }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+  .btn-game { background: linear-gradient(135deg, #ff0080, #7928ca); color: white; }
+  .btn-game:hover { transform: translateY(-2px); filter: brightness(1.15); }
+  .scroll-hint {
+    position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+    color: var(--muted); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+    animation: fadeUp 1s ease 1s both;
+  }
+  .scroll-line {
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollAnim 2s ease infinite;
+  }
+  @keyframes scrollAnim {
+    0% { transform: scaleY(0); transform-origin: top; }
+    50% { transform: scaleY(1); transform-origin: top; }
+    51% { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* SECTION COMMON */
+  .section-inner { max-width: 900px; margin: 0 auto; padding: 5rem 1.5rem; }
+  .section-label { font-family: 'Space Mono', monospace; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 900; color: var(--cream); line-height: 1.15; margin-bottom: 2rem; }
+  .divider { width: 48px; height: 3px; background: var(--gold); border-radius: 2px; margin-bottom: 2rem; }
+
+  /* ════════════════════════════
+     GAMES SECTION
+  ════════════════════════════ */
+  #games { background: var(--deep); }
+  .games-intro { color: var(--accent); font-size: 0.97rem; line-height: 1.8; max-width: 600px; margin-bottom: 2.5rem; }
+  .games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 1.25rem; }
+
+  .game-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 22px; padding: 2rem 1.5rem 1.75rem;
+    position: relative; overflow: hidden; cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    text-align: center;
+  }
+  .game-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--pink);
+    box-shadow: 0 0 35px rgba(255,77,166,0.18);
+  }
+  .game-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--pink), var(--cyan));
+  }
+  .game-card-glow {
+    position: absolute; inset: 0; pointer-events: none; border-radius: 22px;
+    background: radial-gradient(ellipse at 50% 0%, rgba(255,77,166,0.07), transparent 65%);
+  }
+  .game-emoji { font-size: 3.8rem; margin-bottom: 0.9rem; display: block; line-height: 1; }
+  .game-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: var(--cream); margin-bottom: 0.5rem; }
+  .game-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.65; margin-bottom: 1.4rem; }
+  .game-tag {
+    position: absolute; top: 1rem; right: 1rem;
+    font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--pink);
+    letter-spacing: 0.1em; text-transform: uppercase;
+    background: rgba(255,77,166,0.1); border: 1px solid rgba(255,77,166,0.25);
+    padding: 0.2rem 0.55rem; border-radius: 50px;
+  }
+  .game-play-btn {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    padding: 0.65rem 1.5rem; border-radius: 50px;
+    background: linear-gradient(135deg, #ff0080, #7928ca);
+    color: white; font-size: 0.82rem; font-weight: 700;
+    border: none; cursor: pointer; transition: all 0.2s; letter-spacing: 0.03em;
+  }
+  .game-play-btn:hover { transform: scale(1.06); filter: brightness(1.15); }
+
+  /* GAME MODAL */
+  .game-modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.93);
+    backdrop-filter: blur(10px);
+    z-index: 9999; display: none;
+    justify-content: center; align-items: center;
+    padding: 0.75rem;
+  }
+  .game-modal-overlay.open { display: flex; animation: modalFade 0.2s ease; }
+  @keyframes modalFade { from { opacity: 0; } to { opacity: 1; } }
+  .game-modal {
+    width: 100%; max-width: 460px;
+    height: 92vh; max-height: 700px;
+    background: #0a0a0a;
+    border-radius: 22px;
+    border: 1px solid rgba(255,77,166,0.35);
+    box-shadow: 0 0 60px rgba(255,77,166,0.15), 0 0 120px rgba(0,229,255,0.05);
+    overflow: hidden; display: flex; flex-direction: column;
+    animation: modalSlide 0.3s ease;
+  }
+  @keyframes modalSlide {
+    from { transform: scale(0.9) translateY(24px); opacity: 0; }
+    to { transform: scale(1) translateY(0); opacity: 1; }
+  }
+  .game-modal-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.7rem 1.1rem;
+    background: rgba(255,77,166,0.07);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    flex-shrink: 0;
+  }
+  .game-modal-title { font-family: 'Playfair Display', serif; font-size: 0.95rem; font-weight: 700; color: var(--pink); }
+  .game-modal-close {
+    width: 30px; height: 30px; border-radius: 50%;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1);
+    color: var(--text); font-size: 0.9rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; transition: all 0.2s;
+  }
+  .game-modal-close:hover { background: rgba(255,77,166,0.2); color: var(--pink); }
+  .game-modal iframe { flex: 1; border: none; width: 100%; background: #050505; }
+  @media (max-width: 500px) {
+    .game-modal { max-width: 100%; height: 96vh; border-radius: 14px; }
+  }
+
+  /* ABOUT */
+  #about { background: var(--black); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  @media (max-width: 640px) { .about-grid { grid-template-columns: 1fr; gap: 2rem; } }
+  .about-text p { color: var(--accent); line-height: 1.9; margin-bottom: 1rem; font-size: 0.97rem; }
+  .info-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; display: grid; gap: 0.8rem; }
+  .info-row { display: flex; gap: 0.75rem; align-items: flex-start; }
+  .info-label { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; min-width: 85px; padding-top: 0.1rem; }
+  .info-value { font-size: 0.87rem; color: var(--text); font-weight: 500; }
+  .info-divider { height: 1px; background: var(--border); margin: 0.2rem 0; }
+
+  /* INTERESTS */
+  #interests { background: var(--deep); }
+  .interests-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+  .interest-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem 1.5rem; position: relative; overflow: hidden; transition: transform 0.3s, border-color 0.3s; }
+  .interest-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+  .interest-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent-color, var(--gold)), transparent); }
+  .interest-icon { font-size: 2rem; margin-bottom: 0.75rem; display: block; }
+  .interest-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; color: var(--cream); margin-bottom: 0.4rem; }
+  .interest-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.6; }
+
+  /* FAMILY */
+  #family { background: var(--black); }
+  .family-tree { display: grid; gap: 1rem; margin-top: 1rem; }
+  .family-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem; display: flex; align-items: center; gap: 1rem; transition: border-color 0.25s; }
+  .family-card:hover { border-color: var(--gold); }
+  .family-avatar { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; background: rgba(212,168,67,0.12); border: 1px solid rgba(212,168,67,0.3); }
+  .family-name { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--cream); }
+  .family-role { font-size: 0.76rem; color: var(--gold); font-family: 'Space Mono', monospace; letter-spacing: 0.04em; }
+  .family-desc { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; line-height: 1.5; }
+  .family-legacy { background: linear-gradient(135deg, rgba(212,168,67,0.08), rgba(168,159,212,0.08)); border: 1px solid rgba(212,168,67,0.25); border-radius: 14px; padding: 1.5rem; margin-top: 1rem; }
+  .family-legacy p { font-size: 0.9rem; color: var(--accent); line-height: 1.8; font-style: italic; }
+
+  /* PERSONALITY */
+  #personality { background: var(--deep); }
+  .traits-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .trait-pill { background: var(--card); border: 1px solid var(--border); border-radius: 50px; padding: 0.8rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; transition: all 0.25s; }
+  .trait-pill:hover { border-color: var(--gold); background: rgba(212,168,67,0.08); }
+  .trait-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .trait-text { font-size: 0.84rem; font-weight: 600; color: var(--text); }
+
+  /* VISION */
+  #vision { background: var(--black); }
+  .vision-big { font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 5vw, 2.5rem); font-weight: 900; color: var(--cream); line-height: 1.3; margin-bottom: 1.5rem; }
+  .vision-big span { color: var(--gold); }
+  .vision-body { color: var(--accent); font-size: 0.97rem; line-height: 1.9; max-width: 620px; }
+  .vision-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; }
+  .vision-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; transition: transform 0.25s, border-color 0.25s; }
+  .vision-card:hover { transform: translateY(-3px); border-color: var(--teal); }
+  .vision-card-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .vision-card-title { font-weight: 700; font-size: 0.9rem; color: var(--teal); margin-bottom: 0.3rem; }
+  .vision-card-text { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+
+  /* FAVORITES */
+  #favorites { background: var(--deep); }
+  .fav-row { display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+  .fav-card { flex: 1; min-width: 130px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; text-align: center; transition: transform 0.25s; }
+  .fav-card:hover { transform: scale(1.04); }
+  .fav-emoji { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  .fav-label { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--gold); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.3rem; }
+  .fav-value { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--cream); }
+
+  /* QUOTE */
+  #quote { background: var(--black); padding: 5rem 1.5rem; text-align: center; }
+  .quote-mark { font-family: 'Playfair Display', serif; font-size: 5rem; color: var(--gold); line-height: 0.5; display: block; opacity: 0.4; margin-bottom: 1rem; }
+  .quote-text { font-family: 'Playfair Display', serif; font-size: clamp(1.15rem, 4vw, 1.7rem); font-weight: 400; font-style: italic; color: var(--cream); max-width: 680px; margin: 0 auto 1.5rem; line-height: 1.5; }
+  .quote-author { font-family: 'Space Mono', monospace; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.15em; text-transform: uppercase; }
+
+  /* FOOTER */
+  footer { background: var(--deep); border-top: 1px solid var(--border); padding: 3rem 1.5rem; text-align: center; position: relative; z-index: 1; }
+  .footer-name { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: var(--gold); margin-bottom: 0.5rem; }
+  .footer-sub { font-size: 0.82rem; color: var(--muted); margin-bottom: 1.5rem; }
+  .footer-love { font-size: 0.78rem; color: var(--border); }
+  .footer-love span { color: var(--rose); }
+
+  /* REVEAL */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Aliza ✦</div>
+  <ul class="nav-links">
+    <li class="game-link"><a href="#games">🎮 Games</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#interests">Interests</a></li>
+    <li><a href="#vision">Vision</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-badge"><span class="badge-dot"></span>Future IAS Officer · Class IV · Bihar</div>
+  <h1 class="hero-name">Hi, I'm <span>Aliza</span> 👋</h1>
+  <p class="hero-tagline"><em>Dreamer</em> · Young Learner · <em>Future Changemaker</em></p>
+  <p class="hero-intro">
+    A 4th class student with a giant dream — to become an IAS Officer and serve India. I love AI, Robotics, and exploring the universe. I also build games! 🎮
+  </p>
+  <div class="hero-btns">
+    <a href="#about" class="btn btn-primary">Know Me Better</a>
+    <a href="#games" class="btn btn-game">🎮 Play My Games</a>
+    <a href="#vision" class="btn btn-outline">My Vision</a>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ═══════════════════════════
+     GAMES — placed right after hero so it's the FIRST thing visible after scrolling on mobile
+═══════════════════════════ -->
+<section id="games">
+  <div class="section-inner">
+    <p class="section-label reveal">// Made By Me</p>
+    <h2 class="section-title reveal">My Own Games 🎮</h2>
+    <div class="divider reveal"></div>
+    <p class="games-intro reveal">
+      I don't just dream — I create! Here are 2 fun games I made all by myself. Tap <strong style="color:var(--pink)">Play Now</strong> to launch and play right here on the page! 🚀
+    </p>
+    <div class="games-grid">
+
+      <!-- Tic Tac Toe -->
+      <div class="game-card reveal" onclick="openGame('ttt')">
+        <div class="game-card-glow"></div>
+        <span class="game-tag">2 Players</span>
+        <span class="game-emoji">❌⭕</span>
+        <div class="game-title">Aliza Tic Tac Toe</div>
+        <div class="game-desc">Classic X vs O battle! Take turns, outsmart your opponent, get 3 in a row to WIN. Can you beat your friend? 🏆</div>
+        <button class="game-play-btn" onclick="event.stopPropagation();openGame('ttt')">▶ Play Now</button>
+      </div>
+
+      <!-- Catch the Ball -->
+      <div class="game-card reveal" onclick="openGame('ctb')">
+        <div class="game-card-glow"></div>
+        <span class="game-tag">1 Player</span>
+        <span class="game-emoji">🏀</span>
+        <div class="game-title">Catch The Ball</div>
+        <div class="game-desc">Move your basket, catch falling balls, dodge the deadly rocks! Reach 500 points to WIN. Fast hands needed! ⚡</div>
+        <button class="game-play-btn" onclick="event.stopPropagation();openGame('ctb')">▶ Play Now</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GAME MODAL -->
+<div class="game-modal-overlay" id="gameModal">
+  <div class="game-modal">
+    <div class="game-modal-header">
+      <span class="game-modal-title" id="modalTitle">🎮 Game</span>
+      <button class="game-modal-close" onclick="closeGame()">✕</button>
+    </div>
+    <iframe id="gameFrame" src="" allow="autoplay"></iframe>
+  </div>
+</div>
+
+<!-- Embedded game HTML (stored in script tags, not executed) -->
+
+
+
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <p class="section-label reveal">// About Me</p>
+    <h2 class="section-title reveal">A little girl with<br/>big big dreams. 🌟</h2>
+    <div class="divider reveal"></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I live in <strong>Madhubani, Bihar</strong> and my roots are from <strong>Darbhanga District</strong> — a place rich in culture, art, and heritage. I am proud of where I come from.</p>
+        <p>I belong to a respected business family and I carry forward the values of hard work, discipline, and honesty that my family has taught me since childhood.</p>
+        <p>Every single day, I learn something new — whether it's about history, science, technology, or the world beyond our planet. Curiosity is my superpower! 🚀</p>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-row"><span class="info-label">Name</span><span class="info-value">Aliza</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Class</span><span class="info-value">4th Standard</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Father</span><span class="info-value">Md Kamre Alam</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Mother</span><span class="info-value">Nusrat Parween</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Grandfather</span><span class="info-value">Marhum Md Mustafa Ansari</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Location</span><span class="info-value">Madhubani, Bihar</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Native</span><span class="info-value">Darbhanga, Bihar</span></div>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-label">Dream</span><span class="info-value">IAS Officer 🇮🇳</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests">
+  <div class="section-inner">
+    <p class="section-label reveal">// My Passions</p>
+    <h2 class="section-title reveal">Things that make<br/>my eyes light up ✨</h2>
+    <div class="divider reveal"></div>
+    <div class="interests-grid">
+      <div class="interest-card reveal" style="--accent-color:#5bc8b8;"><span class="interest-icon">🤖</span><div class="interest-title">Artificial Intelligence</div><div class="interest-desc">I love thinking about how machines learn and help humans solve big problems. AI feels like magic — and I want to understand how that magic works!</div></div>
+      <div class="interest-card reveal" style="--accent-color:#a89fd4;"><span class="interest-icon">🦾</span><div class="interest-title">Robotics</div><div class="interest-desc">Robots that move, sense, and react fascinate me. I dream of one day building robots that help society and make lives better.</div></div>
+      <div class="interest-card reveal" style="--accent-color:#d4a843;"><span class="interest-icon">🔭</span><div class="interest-title">Space & Universe</div><div class="interest-desc">Black holes, galaxies, stars millions of light-years away — the cosmos is infinite and mysterious. I want to explore beyond what we can see.</div></div>
+      <div class="interest-card reveal" style="--accent-color:#e8846a;"><span class="interest-icon">🧬</span><div class="interest-title">Science Beyond Limits</div><div class="interest-desc">From quantum physics to biotechnology — I want to explore the frontiers of science that challenge everything we know about reality.</div></div>
+      <div class="interest-card reveal" style="--accent-color:#ff4da6;"><span class="interest-icon">🎮</span><div class="interest-title">Game Making</div><div class="interest-desc">I love creating games! It combines creativity, logic, and coding. My Tic Tac Toe and Catch the Ball games are just the beginning!</div></div>
+      <div class="interest-card reveal" style="--accent-color:#a89fd4;"><span class="interest-icon">🇮🇳</span><div class="interest-title">Public Service</div><div class="interest-desc">I care deeply about India and its people. I want to use knowledge and power to bring real change in education, society, and governance.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAMILY -->
+<section id="family">
+  <div class="section-inner">
+    <p class="section-label reveal">// My Family</p>
+    <h2 class="section-title reveal">Roots that keep me<br/>grounded & strong 🌳</h2>
+    <div class="divider reveal"></div>
+    <div class="family-tree">
+      <div class="family-card reveal"><div class="family-avatar">⭐</div><div><div class="family-name">Marhum Md Mustafa Ansari</div><div class="family-role">Grandfather · The Founder</div><div class="family-desc">Started from zero with courage and patience. Built a strong business legacy through sheer dedication and hard work.</div></div></div>
+      <div class="family-card reveal"><div class="family-avatar">💼</div><div><div class="family-name">Md Kamre Alam</div><div class="family-role">Father · Businessman</div><div class="family-desc">Carries forward Dada's legacy with honesty and dedication. My greatest role model in discipline and responsibility.</div></div></div>
+      <div class="family-card reveal"><div class="family-avatar">❤️</div><div><div class="family-name">Nusrat Parween</div><div class="family-role">Mother · Homemaker & Heart of Family</div><div class="family-desc">My strength and support. She fills our home with love, warmth, and the values that shape who I am becoming.</div></div></div>
+    </div>
+    <div class="family-legacy reveal"><p>"I am proud to belong to a family where every generation worked harder than the last. My grandfather's courage is the foundation on which my dreams are built. I will honour that legacy by becoming a servant of the nation."</p></div>
+  </div>
+</section>
+
+<!-- PERSONALITY -->
+<section id="personality">
+  <div class="section-inner">
+    <p class="section-label reveal">// Who I Am</p>
+    <h2 class="section-title reveal">My Personality Traits</h2>
+    <div class="divider reveal"></div>
+    <div class="traits-grid">
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#d4a843;"></div><span class="trait-text">Confident & Curious</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#5bc8b8;"></div><span class="trait-text">Loves Learning</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#a89fd4;"></div><span class="trait-text">Family-Oriented</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#e8846a;"></div><span class="trait-text">Goal Focused</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#d4a843;"></div><span class="trait-text">Creative Mindset</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#5bc8b8;"></div><span class="trait-text">Respectful & Honest</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#a89fd4;"></div><span class="trait-text">Disciplined</span></div>
+      <div class="trait-pill reveal"><div class="trait-dot" style="background:#ff4da6;"></div><span class="trait-text">Science Enthusiast</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+  <div class="section-inner">
+    <p class="section-label reveal">// My Dream</p>
+    <div class="vision-big reveal">I will become an<br/><span>IAS Officer</span><br/>&amp; serve India. 🇮🇳</div>
+    <p class="vision-body reveal">My vision is not just a career — it's a calling. I want to work for society, uplift education, and bring development to people who need it most. I believe that a child with the right values and determination can change the world. That child is me.</p>
+    <div class="vision-cards">
+      <div class="vision-card reveal"><div class="vision-card-icon">🎓</div><div class="vision-card-title">Education for All</div><div class="vision-card-text">Ensure every child in Bihar gets quality education and equal opportunity.</div></div>
+      <div class="vision-card reveal"><div class="vision-card-icon">🏗️</div><div class="vision-card-title">Development</div><div class="vision-card-text">Build infrastructure, improve public services and create real change on the ground.</div></div>
+      <div class="vision-card reveal"><div class="vision-card-icon">🤝</div><div class="vision-card-title">Social Justice</div><div class="vision-card-text">Work for equality, fairness, and dignity for every citizen of India.</div></div>
+      <div class="vision-card reveal"><div class="vision-card-icon">🔬</div><div class="vision-card-title">Science & Innovation</div><div class="vision-card-text">Champion AI and technology in public policy to build India of tomorrow.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAVORITES -->
+<section id="favorites">
+  <div class="section-inner">
+    <p class="section-label reveal">// My Favorites</p>
+    <h2 class="section-title reveal">Things I love 🩷</h2>
+    <div class="divider reveal"></div>
+    <div class="fav-row">
+      <div class="fav-card reveal"><div class="fav-emoji">🖤</div><div class="fav-label">Fav Color</div><div class="fav-value">Black</div></div>
+      <div class="fav-card reveal"><div class="fav-emoji">🍲</div><div class="fav-label">Fav Food</div><div class="fav-value">Shahi Paneer</div></div>
+      <div class="fav-card reveal"><div class="fav-emoji">🔭</div><div class="fav-label">Fav Topic</div><div class="fav-value">Space & AI</div></div>
+      <div class="fav-card reveal"><div class="fav-emoji">🇮🇳</div><div class="fav-label">Dream Career</div><div class="fav-value">IAS Officer</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section id="quote">
+  <span class="quote-mark">"</span>
+  <p class="quote-text reveal">Small dreams become big achievements when we work hard with honesty and dedication.</p>
+  <p class="quote-author reveal">— Aliza's Motto</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Aliza</div>
+  <p class="footer-sub">Future IAS Officer · Madhubani, Bihar 🌸</p>
+  <p class="footer-love">Made with <span>♥</span> dreams, confidence, and love by Aliza.</p>
+</footer>
+
+
+
+<script>
+var sc = document.getElementById('stars');
+for (var i = 0; i < 120; i++) {
+  var s = document.createElement('span');
+  var sz = Math.random() * 2.5 + 0.5;
+  s.style.cssText = 'width:'+sz+'px;height:'+sz+'px;top:'+(Math.random()*100)+'%;left:'+(Math.random()*100)+'%;--d:'+(2+Math.random()*4)+'s;--op:'+(0.2+Math.random()*0.7)+';animation-delay:'+(Math.random()*5)+'s;';
+  sc.appendChild(s);
+}
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) {
+      var idx = Array.from(e.target.parentElement ? e.target.parentElement.children : []).indexOf(e.target);
+      setTimeout(function() { e.target.classList.add('visible'); }, idx * 75);
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+</script>
+
+<script>
+// Original game files encoded as base64 - not modified at all
+var GAME_DATA = {
+  ttt: "data:text/html;base64,PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04IiAvPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCIvPgo8dGl0bGU+QWxpemEgVGljIFRhYyBUb2U8L3RpdGxlPgoKPHN0eWxlPgoKKnsKICAgIG1hcmdpbjowOwogICAgcGFkZGluZzowOwogICAgYm94LXNpemluZzpib3JkZXItYm94Owp9Cgpib2R5ewogICAgZm9udC1mYW1pbHk6QXJpYWwsIHNhbnMtc2VyaWY7CiAgICBiYWNrZ3JvdW5kOiMwNTA1MDU7CiAgICBtaW4taGVpZ2h0OjEwMHZoOwogICAgZGlzcGxheTpmbGV4OwogICAganVzdGlmeS1jb250ZW50OmNlbnRlcjsKICAgIGFsaWduLWl0ZW1zOmNlbnRlcjsKICAgIG92ZXJmbG93OmhpZGRlbjsKICAgIHBhZGRpbmc6MTVweDsKfQoKLyogQmFja2dyb3VuZCBHbG93ICovCgpib2R5OjpiZWZvcmV7CiAgICBjb250ZW50OiIiOwogICAgcG9zaXRpb246YWJzb2x1dGU7CiAgICB3aWR0aDozNTBweDsKICAgIGhlaWdodDozNTBweDsKICAgIGJhY2tncm91bmQ6I2ZmMDA4MDsKICAgIGZpbHRlcjpibHVyKDEyMHB4KTsKICAgIHRvcDotMTAwcHg7CiAgICBsZWZ0Oi0xMDBweDsKICAgIG9wYWNpdHk6MC41Owp9Cgpib2R5OjphZnRlcnsKICAgIGNvbnRlbnQ6IiI7CiAgICBwb3NpdGlvbjphYnNvbHV0ZTsKICAgIHdpZHRoOjM1MHB4OwogICAgaGVpZ2h0OjM1MHB4OwogICAgYmFja2dyb3VuZDojMDBlNWZmOwogICAgZmlsdGVyOmJsdXIoMTIwcHgpOwogICAgYm90dG9tOi0xMDBweDsKICAgIHJpZ2h0Oi0xMDBweDsKICAgIG9wYWNpdHk6MC41Owp9CgovKiBNYWluIENvbnRhaW5lciAqLwoKLmdhbWUtY29udGFpbmVyewogICAgcG9zaXRpb246cmVsYXRpdmU7CiAgICB6LWluZGV4OjI7CiAgICB3aWR0aDoxMDAlOwogICAgbWF4LXdpZHRoOjQyMHB4OwogICAgYmFja2dyb3VuZDpyZ2JhKDI1NSwyNTUsMjU1LDAuMDYpOwogICAgYm9yZGVyOjFweCBzb2xpZCByZ2JhKDI1NSwyNTUsMjU1LDAuMDgpOwogICAgYmFja2Ryb3AtZmlsdGVyOmJsdXIoMTVweCk7CiAgICBib3JkZXItcmFkaXVzOjI4cHg7CiAgICBwYWRkaW5nOjI1cHg7CiAgICB0ZXh0LWFsaWduOmNlbnRlcjsKICAgIGJveC1zaGFkb3c6MCAwIDMwcHggcmdiYSgyNTUsMjU1LDI1NSwwLjA1KTsKfQoKLyogSGVhZGluZyAqLwoKaDF7CiAgICBjb2xvcjp3aGl0ZTsKICAgIGZvbnQtc2l6ZTozNHB4OwogICAgbWFyZ2luLWJvdHRvbToxMHB4OwogICAgbGV0dGVyLXNwYWNpbmc6MXB4Owp9CgoudGl0bGUtZ2xvd3sKICAgIGNvbG9yOiNmZjRkYTY7CiAgICB0ZXh0LXNoYWRvdzoKICAgIDAgMCAxMHB4ICNmZjRkYTYsCiAgICAwIDAgMjBweCAjZmY0ZGE2Owp9CgovKiBTdGF0dXMgKi8KCiNzdGF0dXN7CiAgICBjb2xvcjojZDFkMWQxOwogICAgZm9udC1zaXplOjIwcHg7CiAgICBtYXJnaW4tYm90dG9tOjI1cHg7Cn0KCi8qIEJvYXJkICovCgouYm9hcmR7CiAgICBkaXNwbGF5OmdyaWQ7CiAgICBncmlkLXRlbXBsYXRlLWNvbHVtbnM6cmVwZWF0KDMsMWZyKTsKICAgIGdhcDoxMnB4Owp9CgovKiBDZWxsICovCgouY2VsbHsKICAgIGFzcGVjdC1yYXRpbzoxLzE7CiAgICBiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsMC4wOCk7CiAgICBib3JkZXItcmFkaXVzOjIwcHg7CiAgICBkaXNwbGF5OmZsZXg7CiAgICBqdXN0aWZ5LWNvbnRlbnQ6Y2VudGVyOwogICAgYWxpZ24taXRlbXM6Y2VudGVyOwogICAgZm9udC1zaXplOjUycHg7CiAgICBmb250LXdlaWdodDpib2xkOwogICAgY3Vyc29yOnBvaW50ZXI7CiAgICB0cmFuc2l0aW9uOjAuMjVzOwogICAgYm9yZGVyOjFweCBzb2xpZCByZ2JhKDI1NSwyNTUsMjU1LDAuMDgpOwp9CgouY2VsbDpob3ZlcnsKICAgIHRyYW5zZm9ybTpzY2FsZSgxLjA1KTsKICAgIGJhY2tncm91bmQ6cmdiYSgyNTUsMjU1LDI1NSwwLjEyKTsKfQoKLyogWCBhbmQgTyBDb2xvcnMgKi8KCi54ewogICAgY29sb3I6I2ZmNDA4MTsKICAgIHRleHQtc2hhZG93OjAgMCAxNXB4ICNmZjQwODE7Cn0KCi5vewogICAgY29sb3I6IzAwZTVmZjsKICAgIHRleHQtc2hhZG93OjAgMCAxNXB4ICMwMGU1ZmY7Cn0KCi8qIEJ1dHRvbiAqLwoKYnV0dG9uewogICAgbWFyZ2luLXRvcDoyNXB4OwogICAgd2lkdGg6MTAwJTsKICAgIHBhZGRpbmc6MTVweDsKICAgIGJvcmRlcjpub25lOwogICAgYm9yZGVyLXJhZGl1czoxNnB4OwogICAgYmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoNDVkZWcsI2ZmMDA4MCwjNzkyOGNhKTsKICAgIGNvbG9yOndoaXRlOwogICAgZm9udC1zaXplOjE4cHg7CiAgICBmb250LXdlaWdodDpib2xkOwogICAgY3Vyc29yOnBvaW50ZXI7CiAgICB0cmFuc2l0aW9uOjAuM3M7Cn0KCmJ1dHRvbjpob3ZlcnsKICAgIHRyYW5zZm9ybTpzY2FsZSgxLjAzKTsKfQoKLyogUG9wdXAgKi8KCi5wb3B1cHsKICAgIHBvc2l0aW9uOmZpeGVkOwogICAgdG9wOjA7CiAgICBsZWZ0OjA7CiAgICB3aWR0aDoxMDAlOwogICAgaGVpZ2h0OjEwMCU7CiAgICBiYWNrZ3JvdW5kOnJnYmEoMCwwLDAsMC44KTsKICAgIGRpc3BsYXk6bm9uZTsKICAgIGp1c3RpZnktY29udGVudDpjZW50ZXI7CiAgICBhbGlnbi1pdGVtczpjZW50ZXI7CiAgICB6LWluZGV4OjEwOwogICAgcGFkZGluZzoyMHB4Owp9CgoucG9wdXAtY29udGVudHsKICAgIHdpZHRoOjEwMCU7CiAgICBtYXgtd2lkdGg6MzQwcHg7CiAgICBiYWNrZ3JvdW5kOiMxMTE7CiAgICBib3JkZXItcmFkaXVzOjI1cHg7CiAgICBwYWRkaW5nOjM1cHggMjVweDsKICAgIHRleHQtYWxpZ246Y2VudGVyOwogICAgYm9yZGVyOjFweCBzb2xpZCByZ2JhKDI1NSwyNTUsMjU1LDAuMDgpOwogICAgYW5pbWF0aW9uOnBvcHVwQW5pbSAwLjRzIGVhc2U7Cn0KCi5wb3B1cC1jb250ZW50IGgyewogICAgY29sb3I6IzAwZmZhZTsKICAgIGZvbnQtc2l6ZTozOHB4OwogICAgbWFyZ2luLWJvdHRvbToxNXB4Owp9CgoucG9wdXAtY29udGVudCBwewogICAgY29sb3I6d2hpdGU7CiAgICBmb250LXNpemU6MjRweDsKICAgIG1hcmdpbi1ib3R0b206MjBweDsKfQoKQGtleWZyYW1lcyBwb3B1cEFuaW17CiAgICBmcm9tewogICAgICAgIHRyYW5zZm9ybTpzY2FsZSgwLjYpOwogICAgICAgIG9wYWNpdHk6MDsKICAgIH0KICAgIHRvewogICAgICAgIHRyYW5zZm9ybTpzY2FsZSgxKTsKICAgICAgICBvcGFjaXR5OjE7CiAgICB9Cn0KCi8qIE1vYmlsZSAqLwoKQG1lZGlhKG1heC13aWR0aDo0ODBweCl7CgogICAgaDF7CiAgICAgICAgZm9udC1zaXplOjI4cHg7CiAgICB9CgogICAgI3N0YXR1c3sKICAgICAgICBmb250LXNpemU6MThweDsKICAgIH0KCiAgICAuY2VsbHsKICAgICAgICBmb250LXNpemU6NDJweDsKICAgICAgICBib3JkZXItcmFkaXVzOjE2cHg7CiAgICB9CgogICAgLnBvcHVwLWNvbnRlbnQgaDJ7CiAgICAgICAgZm9udC1zaXplOjMycHg7CiAgICB9CgogICAgLnBvcHVwLWNvbnRlbnQgcHsKICAgICAgICBmb250LXNpemU6MjJweDsKICAgIH0KfQoKPC9zdHlsZT4KPC9oZWFkPgoKPGJvZHk+Cgo8ZGl2IGNsYXNzPSJnYW1lLWNvbnRhaW5lciI+CgogICAgPGgxPgogICAgICAgIDxzcGFuIGNsYXNzPSJ0aXRsZS1nbG93Ij5BbGl6YTwvc3Bhbj4KICAgICAgICBUaWMgVGFjIFRvZQogICAgPC9oMT4KCiAgICA8ZGl2IGlkPSJzdGF0dXMiPlBsYXllciBYIFR1cm48L2Rpdj4KCiAgICA8ZGl2IGNsYXNzPSJib2FyZCI+CgogICAgICAgIDxkaXYgY2xhc3M9ImNlbGwiIG9uY2xpY2s9InBsYXkodGhpcywwKSI+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iY2VsbCIgb25jbGljaz0icGxheSh0aGlzLDEpIj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJjZWxsIiBvbmNsaWNrPSJwbGF5KHRoaXMsMikiPjwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzPSJjZWxsIiBvbmNsaWNrPSJwbGF5KHRoaXMsMykiPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNlbGwiIG9uY2xpY2s9InBsYXkodGhpcyw0KSI+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iY2VsbCIgb25jbGljaz0icGxheSh0aGlzLDUpIj48L2Rpdj4KCiAgICAgICAgPGRpdiBjbGFzcz0iY2VsbCIgb25jbGljaz0icGxheSh0aGlzLDYpIj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJjZWxsIiBvbmNsaWNrPSJwbGF5KHRoaXMsNykiPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNlbGwiIG9uY2xpY2s9InBsYXkodGhpcyw4KSI+PC9kaXY+CgogICAgPC9kaXY+CgogICAgPGJ1dHRvbiBvbmNsaWNrPSJyZXN0YXJ0R2FtZSgpIj4KICAgICAgICDwn5SEIFJlc3RhcnQgR2FtZQogICAgPC9idXR0b24+Cgo8L2Rpdj4KCjwhLS0gV2lubmVyIFBvcHVwIC0tPgoKPGRpdiBjbGFzcz0icG9wdXAiIGlkPSJwb3B1cCI+CgogICAgPGRpdiBjbGFzcz0icG9wdXAtY29udGVudCI+CgogICAgICAgIDxoMj7wn46JIFZpY3Rvcnkg8J+OiTwvaDI+CgogICAgICAgIDxwIGlkPSJ3aW5uZXJUZXh0Ij48L3A+CgogICAgICAgIDxidXR0b24gb25jbGljaz0icmVzdGFydEdhbWUoKSI+CiAgICAgICAgICAgIFBsYXkgQWdhaW4KICAgICAgICA8L2J1dHRvbj4KCiAgICA8L2Rpdj4KCjwvZGl2PgoKPHNjcmlwdD4KCmxldCBjdXJyZW50UGxheWVyID0gIlgiOwoKbGV0IGJvYXJkID0gWyIiLCIiLCIiLCIiLCIiLCIiLCIiLCIiLCIiXTsKCmxldCBnYW1lT3ZlciA9IGZhbHNlOwoKZnVuY3Rpb24gcGxheShjZWxsLGluZGV4KXsKCiAgICBpZihib2FyZFtpbmRleF0gIT09ICIiIHx8IGdhbWVPdmVyKXsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgYm9hcmRbaW5kZXhdID0gY3VycmVudFBsYXllcjsKCiAgICBjZWxsLmlubmVySFRNTCA9IGN1cnJlbnRQbGF5ZXI7CgogICAgY2VsbC5jbGFzc0xpc3QuYWRkKGN1cnJlbnRQbGF5ZXIudG9Mb3dlckNhc2UoKSk7CgogICAgY2hlY2tXaW5uZXIoKTsKCiAgICBpZighZ2FtZU92ZXIpewoKICAgICAgICBjdXJyZW50UGxheWVyID0gY3VycmVudFBsYXllciA9PT0gIlgiID8gIk8iIDogIlgiOwoKICAgICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic3RhdHVzIikuaW5uZXJIVE1MID0KICAgICAgICAiUGxheWVyICIgKyBjdXJyZW50UGxheWVyICsgIiBUdXJuIjsKICAgIH0KfQoKZnVuY3Rpb24gY2hlY2tXaW5uZXIoKXsKCiAgICBsZXQgd2lucyA9IFsKCiAgICAgICAgWzAsMSwyXSwKICAgICAgICBbMyw0LDVdLAogICAgICAgIFs2LDcsOF0sCgogICAgICAgIFswLDMsNl0sCiAgICAgICAgWzEsNCw3XSwKICAgICAgICBbMiw1LDhdLAoKICAgICAgICBbMCw0LDhdLAogICAgICAgIFsyLDQsNl0KICAgIF07CgogICAgZm9yKGxldCBjb21ibyBvZiB3aW5zKXsKCiAgICAgICAgbGV0IGEgPSBjb21ib1swXTsKICAgICAgICBsZXQgYiA9IGNvbWJvWzFdOwogICAgICAgIGxldCBjID0gY29tYm9bMl07CgogICAgICAgIGlmKAogICAgICAgICAgICBib2FyZFthXSAmJgogICAgICAgICAgICBib2FyZFthXSA9PT0gYm9hcmRbYl0gJiYKICAgICAgICAgICAgYm9hcmRbYV0gPT09IGJvYXJkW2NdCiAgICAgICAgKXsKCiAgICAgICAgICAgIGdhbWVPdmVyID0gdHJ1ZTsKCiAgICAgICAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJ3aW5uZXJUZXh0IikuaW5uZXJIVE1MID0KICAgICAgICAgICAgIvCfj4YgUGxheWVyICIgKyBib2FyZFthXSArICIgV2lucyI7CgogICAgICAgICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicG9wdXAiKS5zdHlsZS5kaXNwbGF5ID0gImZsZXgiOwoKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgIH0KCiAgICAvKiBEcmF3ICovCgogICAgaWYoIWJvYXJkLmluY2x1ZGVzKCIiKSl7CgogICAgICAgIGdhbWVPdmVyID0gdHJ1ZTsKCiAgICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoIndpbm5lclRleHQiKS5pbm5lckhUTUwgPQogICAgICAgICLwn5iEIE1hdGNoIERyYXciOwoKICAgICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicG9wdXAiKS5zdHlsZS5kaXNwbGF5ID0gImZsZXgiOwogICAgfQp9CgpmdW5jdGlvbiByZXN0YXJ0R2FtZSgpewoKICAgIGJvYXJkID0gWyIiLCIiLCIiLCIiLCIiLCIiLCIiLCIiLCIiXTsKCiAgICBjdXJyZW50UGxheWVyID0gIlgiOwoKICAgIGdhbWVPdmVyID0gZmFsc2U7CgogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInN0YXR1cyIpLmlubmVySFRNTCA9CiAgICAiUGxheWVyIFggVHVybiI7CgogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInBvcHVwIikuc3R5bGUuZGlzcGxheSA9ICJub25lIjsKCiAgICBsZXQgY2VsbHMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCIuY2VsbCIpOwoKICAgIGNlbGxzLmZvckVhY2goY2VsbCA9PiB7CgogICAgICAgIGNlbGwuaW5uZXJIVE1MID0gIiI7CgogICAgICAgIGNlbGwuY2xhc3NMaXN0LnJlbW92ZSgieCIpOwoKICAgICAgICBjZWxsLmNsYXNzTGlzdC5yZW1vdmUoIm8iKTsKICAgIH0pOwp9Cgo8L3NjcmlwdD4KCjwvYm9keT4KPC9odG1sPg==",
+  ctb: "data:text/html;base64,PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04IiAvPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCIvPgo8dGl0bGU+Q2F0Y2ggVGhlIEJhbGwgLSBNYWRlIEJ5IEFsaXphPC90aXRsZT4KCjxzdHlsZT4KCip7CiAgICBtYXJnaW46MDsKICAgIHBhZGRpbmc6MDsKICAgIGJveC1zaXppbmc6Ym9yZGVyLWJveDsKfQoKYm9keXsKICAgIG92ZXJmbG93OmhpZGRlbjsKICAgIGZvbnQtZmFtaWx5OkFyaWFsLCBzYW5zLXNlcmlmOwogICAgYmFja2dyb3VuZDojMDUwNTA1OwogICAgaGVpZ2h0OjEwMHZoOwogICAgZGlzcGxheTpmbGV4OwogICAganVzdGlmeS1jb250ZW50OmNlbnRlcjsKICAgIGFsaWduLWl0ZW1zOmNlbnRlcjsKICAgIHBhZGRpbmc6MTBweDsKfQoKLyogQmFja2dyb3VuZCBHbG93ICovCgpib2R5OjpiZWZvcmV7CiAgICBjb250ZW50OiIiOwogICAgcG9zaXRpb246YWJzb2x1dGU7CiAgICB3aWR0aDozNTBweDsKICAgIGhlaWdodDozNTBweDsKICAgIGJhY2tncm91bmQ6I2ZmMDA4MDsKICAgIGZpbHRlcjpibHVyKDE0MHB4KTsKICAgIHRvcDotMTAwcHg7CiAgICBsZWZ0Oi0xMDBweDsKICAgIG9wYWNpdHk6MC41Owp9Cgpib2R5OjphZnRlcnsKICAgIGNvbnRlbnQ6IiI7CiAgICBwb3NpdGlvbjphYnNvbHV0ZTsKICAgIHdpZHRoOjM1MHB4OwogICAgaGVpZ2h0OjM1MHB4OwogICAgYmFja2dyb3VuZDojMDBlNWZmOwogICAgZmlsdGVyOmJsdXIoMTQwcHgpOwogICAgYm90dG9tOi0xMDBweDsKICAgIHJpZ2h0Oi0xMDBweDsKICAgIG9wYWNpdHk6MC41Owp9CgovKiBHYW1lIEJveCAqLwoKLmdhbWUtY29udGFpbmVyewogICAgcG9zaXRpb246cmVsYXRpdmU7CiAgICB3aWR0aDoxMDAlOwogICAgbWF4LXdpZHRoOjQ1MHB4OwogICAgaGVpZ2h0Ojk1dmg7CiAgICBiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsMC4wNSk7CiAgICBib3JkZXItcmFkaXVzOjMwcHg7CiAgICBvdmVyZmxvdzpoaWRkZW47CiAgICBib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjU1LDI1NSwyNTUsMC4wOCk7CiAgICBiYWNrZHJvcC1maWx0ZXI6Ymx1cigxNHB4KTsKICAgIGJveC1zaGFkb3c6MCAwIDMwcHggcmdiYSgyNTUsMjU1LDI1NSwwLjA1KTsKfQoKLyogVGl0bGUgKi8KCi50aXRsZXsKICAgIHRleHQtYWxpZ246Y2VudGVyOwogICAgY29sb3I6d2hpdGU7CiAgICBmb250LXNpemU6MzBweDsKICAgIHBhZGRpbmctdG9wOjE4cHg7CiAgICB0ZXh0LXNoYWRvdzowIDAgMTJweCAjZmYwMDgwOwp9CgovKiBTY29yZSBCb2FyZCAqLwoKLmhlYWRlcnsKICAgIGRpc3BsYXk6ZmxleDsKICAgIGp1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuOwogICAgcGFkZGluZzoxOHB4OwogICAgY29sb3I6d2hpdGU7CiAgICBmb250LXNpemU6MThweDsKICAgIGZvbnQtd2VpZ2h0OmJvbGQ7Cn0KCi8qIEJhc2tldCAqLwoKI2Jhc2tldHsKICAgIHBvc2l0aW9uOmFic29sdXRlOwogICAgYm90dG9tOjM1cHg7CiAgICBsZWZ0OjUwJTsKICAgIHRyYW5zZm9ybTp0cmFuc2xhdGVYKC01MCUpOwogICAgd2lkdGg6MTAwcHg7CiAgICBoZWlnaHQ6MjJweDsKICAgIGJvcmRlci1yYWRpdXM6MjBweDsKICAgIGJhY2tncm91bmQ6bGluZWFyLWdyYWRpZW50KDQ1ZGVnLCNmZjAwODAsIzc5MjhjYSk7CiAgICBib3gtc2hhZG93OjAgMCAyMHB4ICNmZjAwODA7Cn0KCi8qIEJhbGwgKi8KCi5iYWxsewogICAgcG9zaXRpb246YWJzb2x1dGU7CiAgICB3aWR0aDozOHB4OwogICAgaGVpZ2h0OjM4cHg7CiAgICBib3JkZXItcmFkaXVzOjUwJTsKICAgIGJhY2tncm91bmQ6cmFkaWFsLWdyYWRpZW50KGNpcmNsZSwjZmZmMTc2LCNmZjk4MDApOwogICAgYm94LXNoYWRvdzowIDAgMjBweCAjZmY5ODAwOwp9CgovKiBSb2NrICovCgoucm9ja3sKICAgIHBvc2l0aW9uOmFic29sdXRlOwogICAgd2lkdGg6NDVweDsKICAgIGhlaWdodDo0NXB4OwogICAgYm9yZGVyLXJhZGl1czo1MCU7CiAgICBiYWNrZ3JvdW5kOnJhZGlhbC1ncmFkaWVudChjaXJjbGUsIzllOWU5ZSwjNDI0MjQyKTsKICAgIGJveC1zaGFkb3c6MCAwIDIwcHggIzYxNjE2MTsKICAgIGJvcmRlcjoycHggc29saWQgIzIyMjsKfQoKLyogRm9vdGVyICovCgouZm9vdGVyewogICAgcG9zaXRpb246YWJzb2x1dGU7CiAgICBib3R0b206OHB4OwogICAgd2lkdGg6MTAwJTsKICAgIHRleHQtYWxpZ246Y2VudGVyOwogICAgY29sb3I6I2JkYmRiZDsKICAgIGZvbnQtc2l6ZToxM3B4OwogICAgbGV0dGVyLXNwYWNpbmc6MXB4Owp9CgovKiBQb3B1cCAqLwoKLnBvcHVwewogICAgcG9zaXRpb246YWJzb2x1dGU7CiAgICBpbnNldDowOwogICAgYmFja2dyb3VuZDpyZ2JhKDAsMCwwLDAuODIpOwogICAgZGlzcGxheTpub25lOwogICAganVzdGlmeS1jb250ZW50OmNlbnRlcjsKICAgIGFsaWduLWl0ZW1zOmNlbnRlcjsKICAgIHotaW5kZXg6MTA7CiAgICBwYWRkaW5nOjIwcHg7Cn0KCi5wb3B1cC1jb250ZW50ewogICAgd2lkdGg6MTAwJTsKICAgIG1heC13aWR0aDozNDBweDsKICAgIGJhY2tncm91bmQ6IzExMTsKICAgIGJvcmRlci1yYWRpdXM6MjhweDsKICAgIHBhZGRpbmc6MzVweCAyNXB4OwogICAgdGV4dC1hbGlnbjpjZW50ZXI7CiAgICBhbmltYXRpb246cG9wdXBBbmltIDAuNHMgZWFzZTsKICAgIGJvcmRlcjoxcHggc29saWQgcmdiYSgyNTUsMjU1LDI1NSwwLjA4KTsKfQoKLnBvcHVwLWNvbnRlbnQgaDJ7CiAgICBjb2xvcjojMDBmZmFlOwogICAgZm9udC1zaXplOjM2cHg7CiAgICBtYXJnaW4tYm90dG9tOjE1cHg7Cn0KCi5wb3B1cC1jb250ZW50IHB7CiAgICBjb2xvcjp3aGl0ZTsKICAgIGZvbnQtc2l6ZToyMnB4OwogICAgbWFyZ2luLWJvdHRvbToyMHB4Owp9CgoucG9wdXAtY29udGVudCBidXR0b257CiAgICB3aWR0aDoxMDAlOwogICAgcGFkZGluZzoxNHB4OwogICAgYm9yZGVyOm5vbmU7CiAgICBib3JkZXItcmFkaXVzOjE1cHg7CiAgICBiYWNrZ3JvdW5kOmxpbmVhci1ncmFkaWVudCg0NWRlZywjZmYwMDgwLCM3OTI4Y2EpOwogICAgY29sb3I6d2hpdGU7CiAgICBmb250LXNpemU6MThweDsKICAgIGZvbnQtd2VpZ2h0OmJvbGQ7CiAgICBjdXJzb3I6cG9pbnRlcjsKfQoKLyogQW5pbWF0aW9uICovCgpAa2V5ZnJhbWVzIHBvcHVwQW5pbXsKICAgIGZyb217CiAgICAgICAgdHJhbnNmb3JtOnNjYWxlKDAuNik7CiAgICAgICAgb3BhY2l0eTowOwogICAgfQogICAgdG97CiAgICAgICAgdHJhbnNmb3JtOnNjYWxlKDEpOwogICAgICAgIG9wYWNpdHk6MTsKICAgIH0KfQoKLyogTW9iaWxlICovCgpAbWVkaWEobWF4LXdpZHRoOjUwMHB4KXsKCiAgICAuZ2FtZS1jb250YWluZXJ7CiAgICAgICAgaGVpZ2h0OjEwMHZoOwogICAgICAgIGJvcmRlci1yYWRpdXM6MDsKICAgIH0KCiAgICAudGl0bGV7CiAgICAgICAgZm9udC1zaXplOjI0cHg7CiAgICB9CgogICAgLmhlYWRlcnsKICAgICAgICBmb250LXNpemU6MTZweDsKICAgIH0KCiAgICAjYmFza2V0ewogICAgICAgIHdpZHRoOjg1cHg7CiAgICAgICAgaGVpZ2h0OjE4cHg7CiAgICB9CgogICAgLmJhbGx7CiAgICAgICAgd2lkdGg6MzJweDsKICAgICAgICBoZWlnaHQ6MzJweDsKICAgIH0KCiAgICAucm9ja3sKICAgICAgICB3aWR0aDozOHB4OwogICAgICAgIGhlaWdodDozOHB4OwogICAgfQp9Cgo8L3N0eWxlPgo8L2hlYWQ+Cgo8Ym9keT4KCjxkaXYgY2xhc3M9ImdhbWUtY29udGFpbmVyIiBpZD0iZ2FtZUFyZWEiPgoKICAgIDxkaXYgY2xhc3M9InRpdGxlIj7wn4+AIENhdGNoIFRoZSBCYWxsPC9kaXY+CgogICAgPGRpdiBjbGFzcz0iaGVhZGVyIj4KICAgICAgICA8ZGl2PuKtkCBTY29yZTogPHNwYW4gaWQ9InNjb3JlIj4wPC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXY+8J+OryBUYXJnZXQ6IDUwMDwvZGl2PgogICAgICAgIDxkaXY+4p2k77iPIDxzcGFuIGlkPSJsaXZlcyI+Mzwvc3Bhbj48L2Rpdj4KICAgIDwvZGl2PgoKICAgIDxkaXYgaWQ9ImJhc2tldCI+PC9kaXY+CgogICAgPGRpdiBjbGFzcz0iZm9vdGVyIj4KICAgICAgICBNYWRlIEJ5IEFsaXphIOKcqAogICAgPC9kaXY+CgogICAgPCEtLSBQb3B1cCAtLT4KCiAgICA8ZGl2IGNsYXNzPSJwb3B1cCIgaWQ9InBvcHVwIj4KCiAgICAgICAgPGRpdiBjbGFzcz0icG9wdXAtY29udGVudCI+CgogICAgICAgICAgICA8aDIgaWQ9InBvcHVwVGl0bGUiPkdhbWUgT3ZlcjwvaDI+CgogICAgICAgICAgICA8cCBpZD0icG9wdXBUZXh0Ij48L3A+CgogICAgICAgICAgICA8YnV0dG9uIG9uY2xpY2s9InJlc3RhcnRHYW1lKCkiPgogICAgICAgICAgICAgICAg8J+UhCBQbGF5IEFnYWluCiAgICAgICAgICAgIDwvYnV0dG9uPgoKICAgICAgICA8L2Rpdj4KCiAgICA8L2Rpdj4KCjwvZGl2PgoKPHNjcmlwdD4KCmNvbnN0IGdhbWVBcmVhID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImdhbWVBcmVhIik7Cgpjb25zdCBiYXNrZXQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYmFza2V0Iik7Cgpjb25zdCBzY29yZVRleHQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2NvcmUiKTsKCmNvbnN0IGxpdmVzVGV4dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJsaXZlcyIpOwoKY29uc3QgcG9wdXAgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicG9wdXAiKTsKCmNvbnN0IHBvcHVwVGl0bGUgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicG9wdXBUaXRsZSIpOwoKY29uc3QgcG9wdXBUZXh0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInBvcHVwVGV4dCIpOwoKbGV0IHNjb3JlID0gMDsKCmxldCBsaXZlcyA9IDM7CgpsZXQgZ2FtZVJ1bm5pbmcgPSB0cnVlOwoKbGV0IGJhc2tldFdpZHRoID0gMTAwOwoKbGV0IGJhc2tldFggPSAxNTA7CgovKiBCYXNrZXQgTW92ZSAqLwoKZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigibW91c2Vtb3ZlIiwoZSk9PnsKCiAgICBtb3ZlQmFza2V0KGUuY2xpZW50WCk7Cn0pOwoKZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigidG91Y2htb3ZlIiwoZSk9PnsKCiAgICBtb3ZlQmFza2V0KGUudG91Y2hlc1swXS5jbGllbnRYKTsKfSk7CgpmdW5jdGlvbiBtb3ZlQmFza2V0KHgpewoKICAgIGxldCByZWN0ID0gZ2FtZUFyZWEuZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCk7CgogICAgYmFza2V0V2lkdGggPSBiYXNrZXQub2Zmc2V0V2lkdGg7CgogICAgYmFza2V0WCA9IHggLSByZWN0LmxlZnQgLSBiYXNrZXRXaWR0aC8yOwoKICAgIGlmKGJhc2tldFggPCAwKXsKICAgICAgICBiYXNrZXRYID0gMDsKICAgIH0KCiAgICBpZihiYXNrZXRYID4gcmVjdC53aWR0aCAtIGJhc2tldFdpZHRoKXsKICAgICAgICBiYXNrZXRYID0gcmVjdC53aWR0aCAtIGJhc2tldFdpZHRoOwogICAgfQoKICAgIGJhc2tldC5zdHlsZS5sZWZ0ID0gYmFza2V0WCArICJweCI7Cn0KCi8qIENyZWF0ZSBGYWxsaW5nIEl0ZW0gKi8KCmZ1bmN0aW9uIGNyZWF0ZUl0ZW0odHlwZT0iYmFsbCIpewoKICAgIGlmKCFnYW1lUnVubmluZykgcmV0dXJuOwoKICAgIGNvbnN0IGl0ZW0gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJkaXYiKTsKCiAgICBpdGVtLmNsYXNzTGlzdC5hZGQodHlwZSk7CgogICAgbGV0IHJlY3QgPSBnYW1lQXJlYS5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsKCiAgICBsZXQgc2l6ZSA9IHR5cGUgPT09ICJyb2NrIiA/IDQ1IDogMzg7CgogICAgbGV0IHggPSBNYXRoLnJhbmRvbSgpICogKHJlY3Qud2lkdGggLSBzaXplKTsKCiAgICBsZXQgeSA9IC01MDsKCiAgICAvKiBTcGVlZCBJbmNyZWFzZSAqLwoKICAgIGxldCBzcGVlZCA9IDMgKyAoc2NvcmUgKiAwLjA1KTsKCiAgICBpZihzcGVlZCA+IDE4KXsKICAgICAgICBzcGVlZCA9IDE4OwogICAgfQoKICAgIGl0ZW0uc3R5bGUubGVmdCA9IHggKyAicHgiOwoKICAgIGl0ZW0uc3R5bGUudG9wID0geSArICJweCI7CgogICAgZ2FtZUFyZWEuYXBwZW5kQ2hpbGQoaXRlbSk7CgogICAgbGV0IGZhbGwgPSBzZXRJbnRlcnZhbCgoKT0+ewoKICAgICAgICBpZighZ2FtZVJ1bm5pbmcpewoKICAgICAgICAgICAgY2xlYXJJbnRlcnZhbChmYWxsKTsKCiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CgogICAgICAgIHkgKz0gc3BlZWQ7CgogICAgICAgIGl0ZW0uc3R5bGUudG9wID0geSArICJweCI7CgogICAgICAgIGxldCBiYXNrZXRSZWN0ID0gYmFza2V0LmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpOwoKICAgICAgICBsZXQgaXRlbVJlY3QgPSBpdGVtLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpOwoKICAgICAgICAvKiBDb2xsaXNpb24gKi8KCiAgICAgICAgaWYoCgogICAgICAgICAgICBpdGVtUmVjdC5ib3R0b20gPj0gYmFza2V0UmVjdC50b3AgJiYKICAgICAgICAgICAgaXRlbVJlY3QubGVmdCA8IGJhc2tldFJlY3QucmlnaHQgJiYKICAgICAgICAgICAgaXRlbVJlY3QucmlnaHQgPiBiYXNrZXRSZWN0LmxlZnQKCiAgICAgICAgKXsKCiAgICAgICAgICAgIC8qIFJvY2sgQ2F0Y2ggPSBJbnN0YW50IExvc2UgKi8KCiAgICAgICAgICAgIGlmKHR5cGUgPT09ICJyb2NrIil7CgogICAgICAgICAgICAgICAgc2hvd1BvcHVwKAogICAgICAgICAgICAgICAgICAgICLwn5KAIFlvdSBIaXQgVGhlIFJvY2shIiwKICAgICAgICAgICAgICAgICAgICAiRmluYWwgU2NvcmU6ICIgKyBzY29yZQogICAgICAgICAgICAgICAgKTsKCiAgICAgICAgICAgICAgICBpdGVtLnJlbW92ZSgpOwoKICAgICAgICAgICAgICAgIGNsZWFySW50ZXJ2YWwoZmFsbCk7CgogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKiBCYWxsIENhdGNoICovCgogICAgICAgICAgICBzY29yZSsrOwoKICAgICAgICAgICAgc2NvcmVUZXh0LmlubmVySFRNTCA9IHNjb3JlOwoKICAgICAgICAgICAgaXRlbS5yZW1vdmUoKTsKCiAgICAgICAgICAgIGNsZWFySW50ZXJ2YWwoZmFsbCk7CgogICAgICAgICAgICAvKiBXaW5uZXIgKi8KCiAgICAgICAgICAgIGlmKHNjb3JlID49IDUwMCl7CgogICAgICAgICAgICAgICAgc2hvd1BvcHVwKAogICAgICAgICAgICAgICAgICAgICLwn4+GIFlPVSBXSU4hIiwKICAgICAgICAgICAgICAgICAgICAiQW1hemluZyEgWW91IHJlYWNoZWQgNTAwIHNjb3JlIPCfjokiCiAgICAgICAgICAgICAgICApOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvKiBNaXNzIEJhbGwgKi8KCiAgICAgICAgaWYoeSA+IHJlY3QuaGVpZ2h0KXsKCiAgICAgICAgICAgIGlmKHR5cGUgPT09ICJiYWxsIil7CgogICAgICAgICAgICAgICAgbGl2ZXMtLTsKCiAgICAgICAgICAgICAgICBsaXZlc1RleHQuaW5uZXJIVE1MID0gbGl2ZXM7CgogICAgICAgICAgICAgICAgaWYobGl2ZXMgPD0gMCl7CgogICAgICAgICAgICAgICAgICAgIHNob3dQb3B1cCgKICAgICAgICAgICAgICAgICAgICAgICAgIvCfmKIgR2FtZSBPdmVyIiwKICAgICAgICAgICAgICAgICAgICAgICAgIllvdXIgRmluYWwgU2NvcmU6ICIgKyBzY29yZQogICAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGl0ZW0ucmVtb3ZlKCk7CgogICAgICAgICAgICBjbGVhckludGVydmFsKGZhbGwpOwogICAgICAgIH0KCiAgICB9LDIwKTsKfQoKLyogUG9wdXAgKi8KCmZ1bmN0aW9uIHNob3dQb3B1cCh0aXRsZSx0ZXh0KXsKCiAgICBnYW1lUnVubmluZyA9IGZhbHNlOwoKICAgIHBvcHVwLnN0eWxlLmRpc3BsYXkgPSAiZmxleCI7CgogICAgcG9wdXBUaXRsZS5pbm5lckhUTUwgPSB0aXRsZTsKCiAgICBwb3B1cFRleHQuaW5uZXJIVE1MID0gdGV4dDsKfQoKLyogUmVzdGFydCAqLwoKZnVuY3Rpb24gcmVzdGFydEdhbWUoKXsKCiAgICBsb2NhdGlvbi5yZWxvYWQoKTsKfQoKLyogQ3JlYXRlIEJhbGxzICovCgpzZXRJbnRlcnZhbCgoKT0+ewoKICAgIGlmKGdhbWVSdW5uaW5nKXsKCiAgICAgICAgY3JlYXRlSXRlbSgiYmFsbCIpOwogICAgfQoKfSw5MDApOwoKLyogUmFuZG9tIFJvY2tzICovCgpzZXRJbnRlcnZhbCgoKT0+ewoKICAgIGlmKGdhbWVSdW5uaW5nKXsKCiAgICAgICAgY3JlYXRlSXRlbSgicm9jayIpOwogICAgfQoKfSw0NTAwKTsKCjwvc2NyaXB0PgoKPC9ib2R5Pgo8L2h0bWw+"
+};
+
+var modal  = document.getElementById('gameModal');
+var frame  = document.getElementById('gameFrame');
+var mTitle = document.getElementById('modalTitle');
+
+function openGame(key) {
+  var titles = { ttt: '❌⭕ Aliza Tic Tac Toe', ctb: '🏀 Catch The Ball' };
+  mTitle.textContent = titles[key] || 'Game';
+  frame.src = GAME_DATA[key];
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeGame() {
+  modal.classList.remove('open');
+  frame.src = '';
+  document.body.style.overflow = '';
+}
+
+modal.addEventListener('click', function(e) { if (e.target === modal) closeGame(); });
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeGame(); });
+</script>
+
+</body>
+</html>
